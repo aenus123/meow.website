@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cute Pink Website</title>
+    <style>
+        body {
+            background-color: #FFC1CC; /* Baby pink background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Press Start 2P', cursive; /* Pixelated font */
+        }
+
+        #mainButton {
+            background-color: #FF99AA;
+            border: 4px solid #FF6688;
+            padding: 20px 40px;
+            font-size: 24px;
+            color: #FFF;
+            cursor: pointer;
+            text-align: center;
+            text-transform: uppercase;
+            transition: transform 0.2s;
+        }
+
+        #mainButton:hover {
+            transform: scale(1.1);
+        }
+
+        #searchContainer {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        #searchBar {
+            background-color: #FFE6EE;
+            border: 4px solid #FF6688;
+            padding: 15px;
+            font-size: 20px;
+            color: #333;
+            width: 300px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        #searchButton {
+            background-color: #FF99AA;
+            border: 4px solid #FF6688;
+            padding: 10px 20px;
+            font-size: 18px;
+            color: #FFF;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        #response {
+            display: none;
+            margin-top: 20px;
+            font-size: 18px;
+            color: #FF3366;
+            text-align: center;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <button id="mainButton">Click on me babe</button>
+    <div id="searchContainer">
+        <input type="text" id="searchBar" placeholder="Ask me a question qt">
+        <button id="searchButton">Search</button>
+        <div id="response">Yeah sorry I have no answer to that question I'm dumb as freakkkkkkkkkkk
+    
+        </div>
+    </div>
+
+    <script>
+        const mainButton = document.getElementById('mainButton');
+        const searchContainer = document.getElementById('searchContainer');
+        const searchButton = document.getElementById('searchButton');
+        const response = document.getElementById('response');
+
+        mainButton.addEventListener('click', () => {
+            mainButton.style.display = 'none';
+            searchContainer.style.display = 'flex';
+        });
+
+        searchButton.addEventListener('click', () => {
+            response.style.display = 'block';
+        });
+    </script>
+</body>
+</html>
